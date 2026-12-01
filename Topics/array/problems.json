@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:55:53.557Z",
+  "updatedAt": "2026-12-01T14:56:23.327Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "0198-house-robber/0198-house-robber.cpp",
           "sha": "fca064996a1463d8a2438ba882c3b9585a6aea03",
           "lastSyncedAt": "2026-12-01T14:55:53.557Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2751",
+      "title": "Robot Collisions",
+      "slug": "robot-collisions",
+      "problemName": "2751-robot-collisions",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/robot-collisions/",
+      "folderPath": "2751-robot-collisions/",
+      "readmePath": "2751-robot-collisions/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2751-robot-collisions.cpp",
+          "path": "2751-robot-collisions/2751-robot-collisions.cpp",
+          "sha": "4e8f28ee9ab09bf2b9e1cbd22639c342b7c67f0f",
+          "lastSyncedAt": "2026-12-01T14:56:23.327Z"
         }
       ]
     }
