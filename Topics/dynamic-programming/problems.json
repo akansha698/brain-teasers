@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T14:57:36.329Z",
+  "updatedAt": "2026-12-01T14:59:20.281Z",
   "problems": [
     {
       "frontendId": "121",
@@ -64,6 +64,26 @@
           "path": "0509-fibonacci-number/0509-fibonacci-number.cpp",
           "sha": "69f0120d12a1cd9d2e01b9b557da37b62864dc17",
           "lastSyncedAt": "2026-12-01T14:56:03.153Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "940",
+      "title": "Distinct Subsequences II",
+      "slug": "distinct-subsequences-ii",
+      "problemName": "0940-distinct-subsequences-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/distinct-subsequences-ii/",
+      "folderPath": "0940-distinct-subsequences-ii/",
+      "readmePath": "0940-distinct-subsequences-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0940-distinct-subsequences-ii.cpp",
+          "path": "0940-distinct-subsequences-ii/0940-distinct-subsequences-ii.cpp",
+          "sha": "d1ac577e70106adbffb276026f4dfce2d065d363",
+          "lastSyncedAt": "2026-12-01T14:59:20.281Z"
         }
       ]
     }
