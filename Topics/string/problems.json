@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T14:59:46.841Z",
+  "updatedAt": "2026-12-01T14:59:56.951Z",
   "problems": [
     {
       "frontendId": "5",
@@ -64,6 +64,26 @@
           "path": "0940-distinct-subsequences-ii/0940-distinct-subsequences-ii.cpp",
           "sha": "d1ac577e70106adbffb276026f4dfce2d065d363",
           "lastSyncedAt": "2026-12-01T14:59:20.281Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1190",
+      "title": "Reverse Substrings Between Each Pair of Parentheses",
+      "slug": "reverse-substrings-between-each-pair-of-parentheses",
+      "problemName": "1190-reverse-substrings-between-each-pair-of-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses/",
+      "folderPath": "1190-reverse-substrings-between-each-pair-of-parentheses/",
+      "readmePath": "1190-reverse-substrings-between-each-pair-of-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1190-reverse-substrings-between-each-pair-of-parentheses.cpp",
+          "path": "1190-reverse-substrings-between-each-pair-of-parentheses/1190-reverse-substrings-between-each-pair-of-parentheses.cpp",
+          "sha": "ee759c14cd254b39fc08b9cd4be81d935f892e6c",
+          "lastSyncedAt": "2026-12-01T14:59:56.951Z"
         }
       ]
     },
