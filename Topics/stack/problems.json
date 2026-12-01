@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T14:59:56.951Z",
+  "updatedAt": "2026-12-01T15:00:49.012Z",
   "problems": [
     {
       "frontendId": "1190",
@@ -24,6 +24,26 @@
           "path": "1190-reverse-substrings-between-each-pair-of-parentheses/1190-reverse-substrings-between-each-pair-of-parentheses.cpp",
           "sha": "ee759c14cd254b39fc08b9cd4be81d935f892e6c",
           "lastSyncedAt": "2026-12-01T14:59:56.951Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1598",
+      "title": "Crawler Log Folder",
+      "slug": "crawler-log-folder",
+      "problemName": "1598-crawler-log-folder",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/crawler-log-folder/",
+      "folderPath": "1598-crawler-log-folder/",
+      "readmePath": "1598-crawler-log-folder/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1598-crawler-log-folder.cpp",
+          "path": "1598-crawler-log-folder/1598-crawler-log-folder.cpp",
+          "sha": "2cd10d55eac39a50ba67651a4b34061fbda94d91",
+          "lastSyncedAt": "2026-12-01T15:00:49.012Z"
         }
       ]
     },
