@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-01T14:56:23.327Z",
+  "updatedAt": "2026-12-01T14:57:10.035Z",
   "problems": [
+    {
+      "frontendId": "2696",
+      "title": "Minimum String Length After Removing Substrings",
+      "slug": "minimum-string-length-after-removing-substrings",
+      "problemName": "2696-minimum-string-length-after-removing-substrings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-string-length-after-removing-substrings/",
+      "folderPath": "2696-minimum-string-length-after-removing-substrings/",
+      "readmePath": "2696-minimum-string-length-after-removing-substrings/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2696-minimum-string-length-after-removing-substrings.cpp",
+          "path": "2696-minimum-string-length-after-removing-substrings/2696-minimum-string-length-after-removing-substrings.cpp",
+          "sha": "c3130ac4752c6636b3f2cbd7a1bf3b45187fb160",
+          "lastSyncedAt": "2026-12-01T14:57:10.035Z"
+        }
+      ]
+    },
     {
       "frontendId": "2751",
       "title": "Robot Collisions",
