@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T15:00:49.012Z",
+  "updatedAt": "2026-12-01T15:01:00.253Z",
   "problems": [
     {
       "frontendId": "5",
@@ -104,6 +104,26 @@
           "path": "1190-reverse-substrings-between-each-pair-of-parentheses/1190-reverse-substrings-between-each-pair-of-parentheses.cpp",
           "sha": "ee759c14cd254b39fc08b9cd4be81d935f892e6c",
           "lastSyncedAt": "2026-12-01T14:59:56.951Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1544",
+      "title": "Make The String Great",
+      "slug": "make-the-string-great",
+      "problemName": "1544-make-the-string-great",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/make-the-string-great/",
+      "folderPath": "1544-make-the-string-great/",
+      "readmePath": "1544-make-the-string-great/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1544-make-the-string-great.cpp",
+          "path": "1544-make-the-string-great/1544-make-the-string-great.cpp",
+          "sha": "d139a7046789c15985fd9f7b0a17527c6b09d2cf",
+          "lastSyncedAt": "2026-12-01T15:01:00.253Z"
         }
       ]
     },
