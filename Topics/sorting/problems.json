@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-01T14:58:29.477Z",
+  "updatedAt": "2026-12-01T14:58:50.207Z",
   "problems": [
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "0169-majority-element/",
+      "readmePath": "0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0169-majority-element.cpp",
+          "path": "0169-majority-element/0169-majority-element.cpp",
+          "sha": "7c5f1eb4885f5e5f524460c2f372a03860e2dd13",
+          "lastSyncedAt": "2026-12-01T14:58:50.207Z"
+        }
+      ]
+    },
     {
       "frontendId": "268",
       "title": "Missing Number",
