@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:58:06.852Z",
+  "updatedAt": "2026-12-01T14:58:29.477Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "0198-house-robber/0198-house-robber.cpp",
           "sha": "fca064996a1463d8a2438ba882c3b9585a6aea03",
           "lastSyncedAt": "2026-12-01T14:55:53.557Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "0268-missing-number/",
+      "readmePath": "0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0268-missing-number.cpp",
+          "path": "0268-missing-number/0268-missing-number.cpp",
+          "sha": "109bd48b32abd03e3b6ea131eb1a13dab41c3f38",
+          "lastSyncedAt": "2026-12-01T14:58:29.477Z"
         }
       ]
     },
