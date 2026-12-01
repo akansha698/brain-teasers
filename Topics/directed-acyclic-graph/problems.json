@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "directed-acyclic-graph",
+    "name": "Directed Acyclic Graph",
+    "tagId": "68864"
+  },
+  "updatedAt": "2026-12-01T14:56:44.334Z",
+  "problems": [
+    {
+      "frontendId": "207",
+      "title": "Course Schedule",
+      "slug": "course-schedule",
+      "problemName": "0207-course-schedule",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/course-schedule/",
+      "folderPath": "0207-course-schedule/",
+      "readmePath": "0207-course-schedule/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0207-course-schedule.cpp",
+          "path": "0207-course-schedule/0207-course-schedule.cpp",
+          "sha": "122a1552a902d6db39a07ba42be3f6c6035a63d0",
+          "lastSyncedAt": "2026-12-01T14:56:44.334Z"
+        }
+      ]
+    }
+  ]
+}
