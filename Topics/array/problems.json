@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T15:00:49.012Z",
+  "updatedAt": "2026-12-01T15:01:17.519Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.cpp",
           "sha": "ef7f67e4909a7b430d74e9268459402f43b5432e",
           "lastSyncedAt": "2026-12-01T14:58:06.852Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "456",
+      "title": "132 Pattern",
+      "slug": "132-pattern",
+      "problemName": "0456-132-pattern",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/132-pattern/",
+      "folderPath": "0456-132-pattern/",
+      "readmePath": "0456-132-pattern/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0456-132-pattern.cpp",
+          "path": "0456-132-pattern/0456-132-pattern.cpp",
+          "sha": "fefa2c4af986639fb4f283451c84391a8ea9e9a5",
+          "lastSyncedAt": "2026-12-01T15:01:17.519Z"
         }
       ]
     },
