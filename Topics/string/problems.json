@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T14:59:31.517Z",
+  "updatedAt": "2026-12-01T14:59:46.841Z",
   "problems": [
     {
       "frontendId": "5",
@@ -24,6 +24,26 @@
           "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.cpp",
           "sha": "8a856481ebac0bd952dd94d7029d0b80e1f00f48",
           "lastSyncedAt": "2026-12-01T14:59:31.517Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "647",
+      "title": "Palindromic Substrings",
+      "slug": "palindromic-substrings",
+      "problemName": "0647-palindromic-substrings",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/palindromic-substrings/",
+      "folderPath": "0647-palindromic-substrings/",
+      "readmePath": "0647-palindromic-substrings/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0647-palindromic-substrings.cpp",
+          "path": "0647-palindromic-substrings/0647-palindromic-substrings.cpp",
+          "sha": "2bb30133dc6c2729ae3d9952ba2d72f1b2fc51a9",
+          "lastSyncedAt": "2026-12-01T14:59:46.841Z"
         }
       ]
     },
