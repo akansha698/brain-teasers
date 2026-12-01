@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T15:02:02.810Z",
+  "updatedAt": "2026-12-01T15:02:11.457Z",
   "problems": [
+    {
+      "frontendId": "595",
+      "title": "Big Countries",
+      "slug": "big-countries",
+      "problemName": "0595-big-countries",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/big-countries/",
+      "folderPath": "0595-big-countries/",
+      "readmePath": "0595-big-countries/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0595-big-countries.sql",
+          "path": "0595-big-countries/0595-big-countries.sql",
+          "sha": "f61fc869e0739e6a36a54077a2f916883550bad5",
+          "lastSyncedAt": "2026-12-01T15:02:11.457Z"
+        }
+      ]
+    },
     {
       "frontendId": "610",
       "title": "Triangle Judgement",
