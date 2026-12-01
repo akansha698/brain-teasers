@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:58:50.207Z",
+  "updatedAt": "2026-12-01T14:59:13.646Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "0198-house-robber/0198-house-robber.cpp",
           "sha": "fca064996a1463d8a2438ba882c3b9585a6aea03",
           "lastSyncedAt": "2026-12-01T14:55:53.557Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "228",
+      "title": "Summary Ranges",
+      "slug": "summary-ranges",
+      "problemName": "0228-summary-ranges",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/summary-ranges/",
+      "folderPath": "0228-summary-ranges/",
+      "readmePath": "0228-summary-ranges/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0228-summary-ranges.cpp",
+          "path": "0228-summary-ranges/0228-summary-ranges.cpp",
+          "sha": "e8c5a74a7b2db7c36958ad1b487d5c007cdc7a51",
+          "lastSyncedAt": "2026-12-01T14:59:13.646Z"
         }
       ]
     },
