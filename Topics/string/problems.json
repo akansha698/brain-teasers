@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T14:57:24.450Z",
+  "updatedAt": "2026-12-01T14:59:20.281Z",
   "problems": [
+    {
+      "frontendId": "940",
+      "title": "Distinct Subsequences II",
+      "slug": "distinct-subsequences-ii",
+      "problemName": "0940-distinct-subsequences-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/distinct-subsequences-ii/",
+      "folderPath": "0940-distinct-subsequences-ii/",
+      "readmePath": "0940-distinct-subsequences-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0940-distinct-subsequences-ii.cpp",
+          "path": "0940-distinct-subsequences-ii/0940-distinct-subsequences-ii.cpp",
+          "sha": "d1ac577e70106adbffb276026f4dfce2d065d363",
+          "lastSyncedAt": "2026-12-01T14:59:20.281Z"
+        }
+      ]
+    },
     {
       "frontendId": "1717",
       "title": "Maximum Score From Removing Substrings",
