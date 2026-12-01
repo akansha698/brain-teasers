@@ -5,8 +5,28 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T14:57:10.035Z",
+  "updatedAt": "2026-12-01T14:57:24.450Z",
   "problems": [
+    {
+      "frontendId": "1717",
+      "title": "Maximum Score From Removing Substrings",
+      "slug": "maximum-score-from-removing-substrings",
+      "problemName": "1717-maximum-score-from-removing-substrings",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-score-from-removing-substrings/",
+      "folderPath": "1717-maximum-score-from-removing-substrings/",
+      "readmePath": "1717-maximum-score-from-removing-substrings/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1717-maximum-score-from-removing-substrings.cpp",
+          "path": "1717-maximum-score-from-removing-substrings/1717-maximum-score-from-removing-substrings.cpp",
+          "sha": "decba40fa5044550dad48f1508054ef98becc731",
+          "lastSyncedAt": "2026-12-01T14:57:24.450Z"
+        }
+      ]
+    },
     {
       "frontendId": "2696",
       "title": "Minimum String Length After Removing Substrings",
